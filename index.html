@@ -313,96 +313,87 @@
       color: var(--muted);
     }
 
-        .calendar-card {
+        .big-calendar-card {
       background: var(--card);
       border: 2px solid var(--border);
-      border-radius: 16px;
-      padding: 10px 12px;
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
-
-    .cal-leaf {
-      width: 74px;
-      flex-shrink: 0;
-      border-radius: 12px;
+      border-radius: var(--radius);
       overflow: hidden;
-      border: 2px solid var(--border);
-      background: var(--surface);
+      margin-bottom: 16px;
+      box-shadow: var(--shadow);
       text-align: center;
     }
 
-    .cal-leaf-head {
+    .big-cal-head {
       background: var(--primary);
       color: var(--primary-btn-text);
-      font-size: 0.72rem;
+      padding: 12px 16px;
+      font-size: 1.25rem;
       font-weight: 900;
-      padding: 3px 2px;
-      letter-spacing: 0.02em;
+      letter-spacing: 0.06em;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
     }
 
-    .cal-leaf.is-holiday .cal-leaf-head {
+    .big-calendar-card.is-holiday .big-cal-head {
       background: #DC2626;
       color: #FFFFFF;
     }
 
-    .cal-leaf-day {
-      font-size: 1.9rem;
-      font-weight: 900;
-      line-height: 1.1;
-      padding: 4px 0 1px;
-      color: var(--text);
-      font-variant-numeric: tabular-nums;
+    .big-cal-body {
+      padding: 18px 16px 20px;
     }
 
-    .cal-leaf.is-holiday .cal-leaf-day {
+    .big-cal-day {
+      font-size: clamp(4.2rem, 14vw, 5.6rem);
+      font-weight: 900;
+      line-height: 1;
+      color: var(--text);
+      font-variant-numeric: tabular-nums;
+      margin: 4px 0 8px;
+    }
+
+    .big-calendar-card.is-holiday .big-cal-day {
       color: #F87171;
     }
 
-    [data-theme="light"] .cal-leaf.is-holiday .cal-leaf-day {
+    [data-theme="light"] .big-calendar-card.is-holiday .big-cal-day {
       color: #DC2626;
     }
 
-    .cal-leaf-week {
-      font-size: 0.78rem;
-      font-weight: 800;
-      color: var(--muted);
-      padding-bottom: 4px;
-    }
-
-    .cal-info {
-      flex: 1;
-      min-width: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-
-    .cal-lunar-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 6px;
-      font-size: 1.02rem;
+    .big-cal-lunar {
+      font-size: 1.25rem;
       font-weight: 800;
       color: var(--text);
+      margin-bottom: 12px;
+    }
+
+    .big-cal-badges {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
     }
 
     .holiday-badge {
       display: inline-block;
-      padding: 2px 8px;
+      padding: 5px 12px;
       border-radius: 999px;
-      font-size: 0.82rem;
+      font-size: 0.98rem;
       font-weight: 800;
       background: var(--accent-soft);
       color: var(--accent);
-      border: 1px solid var(--accent);
+      border: 1.5px solid var(--accent);
     }
 
     .solar-badge {
-      font-size: 0.92rem;
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.98rem;
       color: var(--primary-dark);
+      background: var(--primary-soft);
+      border: 1.5px solid var(--primary);
       font-weight: 800;
     }
 
@@ -1378,20 +1369,6 @@
           <button id="voiceToggle" class="chip-btn active" type="button" aria-pressed="true">🗣️ 語音開</button>
         </div>
       </div>
-      <div id="dateBar" class="calendar-card">
-        <div id="calLeaf" class="cal-leaf">
-          <div id="calHead" class="cal-leaf-head">2026年12月</div>
-          <div id="calDay" class="cal-leaf-day">16</div>
-          <div id="calWeek" class="cal-leaf-week">星期三</div>
-        </div>
-        <div class="cal-info">
-          <div class="cal-lunar-row">
-            <span id="calLunarText">農曆</span>
-            <span id="calHolidayBadge" class="holiday-badge"></span>
-          </div>
-          <div id="solarTermText" class="solar-badge"></div>
-        </div>
-      </div>
       <div id="todayBar" class="today-bar">
         <span>今日紀錄</span>
         <span>走路 <strong id="todayWalks">0</strong> 次 · 吃藥 <strong id="todayMeds">0 / 3</strong> 次</span>
@@ -1729,7 +1706,23 @@
                     <div id="medDueContainer" class="med-due-list"></div>
         </section>
 
-                <section class="card">
+                <div>
+          <section id="calLeaf" class="big-calendar-card">
+            <div class="big-cal-head">
+              <span id="calHead">2026 年 12 月</span>
+              <span id="calWeek">星期三</span>
+            </div>
+            <div class="big-cal-body">
+              <div id="calDay" class="big-cal-day">16</div>
+              <div id="calLunarText" class="big-cal-lunar">農曆</div>
+              <div class="big-cal-badges">
+                <span id="calHolidayBadge" class="holiday-badge"></span>
+                <span id="solarTermText" class="solar-badge"></span>
+              </div>
+            </div>
+          </section>
+
+          <section class="card">
           <div class="card-title"><span>🍚 今日吃飯紀錄</span></div>
           <p class="hint-text" style="margin:0 0 10px;">吃飯時按一下，同時餵飽您的史萊姆：</p>
           <div class="meal-grid">
@@ -1768,11 +1761,12 @@
           <div id="slimeColorPicker" class="color-picker-row"></div>
           <p class="hint-text">※ 整點提醒與走路完成時，都會由您的史萊姆親自出面提醒您！走路或訓練完成還會自動獲得活力果實喔。</p>
         </section>
+        </div>
       </div>
     </main>
 
     <footer class="footer">
-      <div>起身動一動 v2.16 · <button id="openDisclaimerBtn" class="footer-link" type="button">免責聲明</button></div>
+      <div>起身動一動 v2.17 · <button id="openDisclaimerBtn" class="footer-link" type="button">免責聲明</button></div>
       <div style="margin-top:4px;">© 2026 葉信男 YEH HSIN NAN</div>
     </footer>
   </div>
