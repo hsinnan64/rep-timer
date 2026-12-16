@@ -175,14 +175,20 @@
       .rwd-two-col .full-span { grid-column: 1 / -1; }
       .game-landscape-layout {
         display: grid;
-        grid-template-columns: 230px 1fr;
-        gap: 20px;
+        grid-template-columns: 260px 1fr;
+        gap: 24px;
         align-items: start;
       }
-      .game-tabs {
+      #pageGame .game-tabs {
         grid-template-columns: repeat(2, 1fr);
-        gap: 8px;
+        gap: 10px;
         margin-bottom: 0;
+      }
+      #pageGame .game-tab-btn {
+        min-height: 52px;
+        font-size: 1.02rem;
+        white-space: nowrap;
+        padding: 8px 10px;
       }
       .slime-svg { width: 170px; height: 150px; }
       .bottom-nav {
@@ -221,7 +227,7 @@
         gap: 14px;
         align-items: start;
       }
-      .game-tabs {
+      #pageGame .game-tabs {
         grid-template-columns: repeat(2, 1fr);
         gap: 6px;
         margin-bottom: 0;
@@ -1659,7 +1665,7 @@
     </main>
 
     <footer class="footer">
-      起身動一動 v2.12 · <button id="openDisclaimerBtn" class="footer-link" type="button">免責聲明</button> · © 2026 葉信男 YEH HSIN NAN
+      起身動一動 v2.13 · <button id="openDisclaimerBtn" class="footer-link" type="button">免責聲明</button> · © 2026 葉信男 YEH HSIN NAN
     </footer>
   </div>
 
