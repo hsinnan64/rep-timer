@@ -1,0 +1,9 @@
+# ai.txt — 對 AI／機器學習系統的使用聲明 / Usage notice for AI and machine-learning systems
+# 網站：起身動一動｜長輩運動計時器與史萊姆健康陪伴（rep-timer）
+# 著作權人：葉信男 YEH HSIN NAN（© 2026，保留一切權利 / All Rights Reserved）
+
+User-Agent: *
+Disallow: /
+
+# 不允許：爬取、蒐集、用於訓練或微調模型、建立資料集、反混淆或還原程式後重製。
+# 允許：一般搜尋與 AI 即時搜尋／引用網站本身（需標示來源與著作權人）。

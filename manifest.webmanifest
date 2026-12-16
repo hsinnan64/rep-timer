@@ -1,0 +1,10 @@
+{
+  "name": "起身動一動｜長輩運動計時器",
+  "short_name": "起身動一動",
+  "description": "專為長輩設計的起身走走提醒、四種復健動作計時、動動手腦小遊戲與可愛史萊姆健康陪伴工具。",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "lang": "zh-Hant"
+}
