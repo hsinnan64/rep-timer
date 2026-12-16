@@ -1414,17 +1414,17 @@
         </div>
 
         <div class="game-tabs" id="gameTabs">
-          <button class="game-tab-btn active" data-game="star" type="button">✨ 星星</button>
+          <button class="game-tab-btn active" data-game="seq" type="button">🔢 1到9</button>
+          <button class="game-tab-btn" data-game="star" type="button">✨ 星星</button>
           <button class="game-tab-btn" data-game="fruit" type="button">🍓 找水果</button>
           <button class="game-tab-btn" data-game="color" type="button">🎨 不同色</button>
           <button class="game-tab-btn" data-game="simon" type="button">🔔 亮燈</button>
           <button class="game-tab-btn" data-game="memory" type="button">🍎 翻牌</button>
-          <button class="game-tab-btn" data-game="seq" type="button">🔢 1到9</button>
           <button class="game-tab-btn" data-game="rps" type="button">✊ 猜拳</button>
           <button class="game-tab-btn" data-game="math" type="button">➕ 算術</button>
         </div>
 
-                <div id="gameStar" class="game-panel active">
+                <div id="gameStar" class="game-panel">
           <div class="game-stat">
             <span>集滿 10 顆星星就過關！</span>
             <span>進度 <strong id="starScore">0 / 10</strong></span>
@@ -1489,7 +1489,7 @@
           </div>
         </div>
 
-                <div id="gameSeq" class="game-panel">
+                <div id="gameSeq" class="game-panel active">
           <div class="game-stat">
             <span>請依序找出數字：<strong id="seqTarget">1</strong></span>
             <span>完成 <strong id="seqDoneCount">0</strong> 局</span>
@@ -1603,7 +1603,7 @@
     </main>
 
     <footer class="footer">
-      起身動一動 v2.8 · <button id="openDisclaimerBtn" class="footer-link" type="button">免責聲明</button> · © 2026 葉信男 YEH HSIN NAN
+      起身動一動 v2.9 · <button id="openDisclaimerBtn" class="footer-link" type="button">免責聲明</button> · © 2026 葉信男 YEH HSIN NAN
     </footer>
   </div>
 
