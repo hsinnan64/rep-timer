@@ -218,25 +218,39 @@
       color: var(--primary-btn-text);
     }
 
-        .time-range {
-      display: flex;
+        .time-range-wrap {
+      margin: 10px 0 12px;
+    }
+
+    .time-range-label {
+      display: block;
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--muted);
+    }
+
+    .time-range {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
       align-items: center;
       gap: 10px;
-      flex-wrap: wrap;
-      margin: 10px 0 12px;
       font-size: 1.05rem;
       font-weight: 700;
     }
 
     select.hour-select {
-      font-size: 1.1rem;
-      font-weight: 700;
-      padding: 10px 14px;
+      width: 100%;
+      font-size: 1.15rem;
+      font-weight: 800;
+      padding: 10px 12px;
       border-radius: 12px;
       border: 2px solid var(--border);
       background: var(--surface);
       color: var(--text);
-      min-height: 48px;
+      min-height: 50px;
+      text-align: center;
+      text-align-last: center;
     }
 
     .hint-text {
@@ -626,11 +640,13 @@
           <button id="hourlyToggle" class="switch-btn on" type="button" aria-pressed="true">已開啟</button>
         </div>
 
-        <div class="time-range">
-          <span>提醒時段：</span>
-          <select id="quietStart" class="hour-select" aria-label="開始提醒時間"></select>
-          <span>到</span>
-          <select id="quietEnd" class="hour-select" aria-label="結束提醒時間"></select>
+        <div class="time-range-wrap">
+          <span class="time-range-label">提醒時段</span>
+          <div class="time-range">
+            <select id="quietStart" class="hour-select" aria-label="開始提醒時間"></select>
+            <span>到</span>
+            <select id="quietEnd" class="hour-select" aria-label="結束提醒時間"></select>
+          </div>
         </div>
 
         <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; margin-top:8px;">
@@ -694,7 +710,7 @@
     </main>
 
     <footer class="footer">
-      起身動一動 v1.1 · © 2026 葉信男 YEH HSIN NAN
+      起身動一動 v1.2 · © 2026 葉信男 YEH HSIN NAN
     </footer>
   </div>
 
