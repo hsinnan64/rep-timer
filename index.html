@@ -176,8 +176,8 @@
       .game-board-wrap { max-width: 460px; margin: 0 auto; }
       .slime-svg { width: 170px; height: 150px; }
       .bottom-nav {
-        width: 100%;
-        max-width: 680px;
+        width: calc(100% - 48px);
+        max-width: 872px;
         margin: 0 auto;
         border-radius: 20px 20px 0 0;
         border-left: 2px solid var(--border);
@@ -189,6 +189,8 @@
       .container { max-width: 1120px; padding: 24px 32px 110px; }
       .rwd-two-col { gap: 24px; }
       .bottom-nav {
+        width: calc(100% - 64px);
+        max-width: 1056px;
         bottom: 14px;
         border-radius: 20px;
         border: 2px solid var(--border);
@@ -1277,7 +1279,7 @@
 
             <section class="card">
         <div class="card-title">
-          <span>🚶 起身走走計時</span>
+          <span>👟 起身走走計時</span>
           <span id="wakeBadge" style="font-size:0.88rem; color:var(--muted); font-weight:700;"></span>
         </div>
 
@@ -1601,7 +1603,7 @@
     </main>
 
     <footer class="footer">
-      起身動一動 v2.7 · <button id="openDisclaimerBtn" class="footer-link" type="button">免責聲明</button> · © 2026 葉信男 YEH HSIN NAN
+      起身動一動 v2.8 · <button id="openDisclaimerBtn" class="footer-link" type="button">免責聲明</button> · © 2026 葉信男 YEH HSIN NAN
     </footer>
   </div>
 
@@ -1622,8 +1624,8 @@
   </div>
 
     <nav class="bottom-nav" aria-label="主要功能切換">
-    <button id="navWalk" class="nav-btn active" type="button">🚶 走走</button>
-    <button id="navRep" class="nav-btn" type="button">🦵 訓練</button>
+    <button id="navWalk" class="nav-btn active" type="button">👟 走走</button>
+    <button id="navRep" class="nav-btn" type="button">⏱️ 訓練</button>
     <button id="navGame" class="nav-btn" type="button">🎮 遊戲</button>
     <button id="navSlime" class="nav-btn" type="button">🫧 史萊姆</button>
   </nav>
